@@ -1,0 +1,22 @@
+{
+  "input_root": "C:/path/to/data/rounds",
+  "output_root": "C:/path/to/output",
+  "tile_size_mode": "crop",
+  "register": true,
+  "dapi_channel": 3,
+  "reference_round": 0,
+  "upsampling": 100,
+  "normalization": "none",
+  "masking_radius": 8,
+  "gaussian_sigma": 1.0,
+  "clip_p_min": 0.0,
+  "clip_p_max": 99.9,
+  "min_distance": 3,
+  "stringency": 0,
+  "min_obj_area": 2,
+  "max_obj_area": 120,
+  "threshold": null,
+  "spot_reference_round": null,
+  "spot_reference_channel": null,
+  "verbose": true
+}
